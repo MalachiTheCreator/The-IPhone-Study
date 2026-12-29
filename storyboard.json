@@ -1,0 +1,61 @@
+{
+  "project": "Australia\u2019s Emu Campaign",
+  "format": "9:16",
+  "fps": 30,
+  "scenes": [
+    {
+      "title": "A war against a bird?",
+      "image": "assets/showdown.png",
+      "caption": "IN 1932, AUSTRALIA DECLARED WAR ON A BIRD.",
+      "narration": "In 1932, Australia declared war on a bird.",
+      "duration": 5.5,
+      "camera": "push",
+      "focus": "center"
+    },
+    {
+      "title": "The farms were struggling",
+      "image": "assets/emu-rampage.png",
+      "caption": "EMU FLOCKS WERE DAMAGING CROPS IN WESTERN AUSTRALIA.",
+      "narration": "Emus were moving through farmland and damaging crops.",
+      "duration": 6,
+      "camera": "pan-left",
+      "focus": "left"
+    },
+    {
+      "title": "The soldiers arrive",
+      "image": "assets/soldier-scene.png",
+      "caption": "SO THE GOVERNMENT SENT IN SOLDIERS.",
+      "narration": "The government sent soldiers to deal with the problem.",
+      "duration": 6,
+      "camera": "push",
+      "focus": "center"
+    },
+    {
+      "title": "The emus scatter",
+      "image": "assets/emu-escape.png",
+      "caption": "THE FAST-MOVING BIRDS WERE HARD TO CONTROL.",
+      "narration": "But the emus scattered, making the operation difficult.",
+      "duration": 6.5,
+      "camera": "pan-right",
+      "focus": "right"
+    },
+    {
+      "title": "The operation ends",
+      "image": "assets/showdown.png",
+      "caption": "AFTER REPEATED EFFORTS, THE OPERATION WAS CALLED OFF.",
+      "narration": "After repeated efforts, the operation was called off.",
+      "duration": 6,
+      "camera": "pull",
+      "focus": "center"
+    },
+    {
+      "title": "The punchline",
+      "image": "assets/character-reference.png",
+      "caption": "AUSTRALIA WENT TO WAR WITH BIRDS\u2026 AND LOST.",
+      "narration": "Australia went to war with birds\u2026 and lost.",
+      "duration": 5.5,
+      "camera": "push",
+      "focus": "center"
+    }
+  ]
+}
